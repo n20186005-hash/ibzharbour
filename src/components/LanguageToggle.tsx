@@ -28,11 +28,7 @@ export default function LanguageToggle() {
     const { pathname, search, hash } = window.location;
     const pathWithoutLocale = pathname.replace(/^\/(es|en|fr|zh-Hant)(?=\/|$)/, '') || '/';
     const normalizedPath = pathWithoutLocale.startsWith('/') ? pathWithoutLocale : `/${pathWithoutLocale}`;
-    const targetPath = nextLocale === 'es'
-      ? normalizedPath
-      : normalizedPath === '/'
-        ? `/${nextLocale}`
-        : `/${nextLocale}${normalizedPath}`;
+    const targetPath = normalizedPath === '/' ? `/${nextLocale}` : `/${nextLocale}${normalizedPath}`;
 
     return `${targetPath}${search}${hash}`;
   };

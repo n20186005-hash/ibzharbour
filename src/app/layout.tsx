@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import {getLocale} from 'next-intl/server';
 import Script from 'next/script';
 
 export const metadata: Metadata = {
@@ -21,9 +22,10 @@ const themeScript = `
   })();
 `;
 
-export default function RootLayout({children}: {children: React.ReactNode}) {
+export default async function RootLayout({children}: {children: React.ReactNode}) {
+  const locale = await getLocale();
   return (
-    <html lang="es" suppressHydrationWarning>
+    <html lang={locale} suppressHydrationWarning>
       <body>
         <Script id="theme-script" strategy="beforeInteractive">
           {themeScript}

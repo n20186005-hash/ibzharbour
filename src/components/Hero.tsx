@@ -11,7 +11,7 @@ export default function Hero() {
       {/* Background image */}
       <div className="absolute inset-0">
         <img
-          src="/gallery/images (1).jpg"
+          src="/gallery/images (9).jpg"
           alt="Ibiza Harbour"
           className="w-full h-full object-cover"
         />

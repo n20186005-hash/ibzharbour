@@ -10,15 +10,17 @@
     "map": "Map",
     "privacy": "Privacy",
     "terms": "Terms",
-    "cookies": "Cookies"
+    "cookies": "Cookies",
+    "menu": "Menu",
+    "nearby": "Heritage"
   },
   "hero": {
     "title": "Ibiza Harbour - Port d'Eivissa",
     "subtitle": "Visitor guide to Ibiza Town's harbour, ferries, marinas and Dalt Vila views",
     "rating": "4.5/5",
-    "reviewCount": "24,376",
+    "reviewCount": "24,452",
     "reviewLabel": "Google Maps reviews",
-    "hours": "Open 24 hours",
+    "hours": "Google Maps: public area listed 24 h",
     "openMaps": "Open on Google Maps",
     "tags": [
       "Harbour",
@@ -84,47 +86,87 @@
   },
   "gallery": {
     "title": "Photo Gallery",
-    "subtitle": "Views of the harbour and surroundings",
+    "subtitle": "Reference photographs; some locations have not been confirmed.",
     "source": "Photo: Google Maps (last updated: 2026). For full gallery, click below.",
     "viewAll": "View all photos on Google Maps",
     "images": [
       {
-        "alt": "Ibiza harbour panorama",
-        "caption": "Harbour panoramic view"
+        "alt": "Coast and offshore islets",
+        "caption": "Coast and offshore islets"
       },
       {
-        "alt": "Luxury yachts",
-        "caption": "Marina yachts"
+        "alt": "Evening light over the harbour",
+        "caption": "Evening light over the harbour"
       },
       {
-        "alt": "Dalt Vila old town",
-        "caption": "Dalt Vila skyline"
+        "alt": "Colourful architecture",
+        "caption": "Colourful architecture"
       },
       {
-        "alt": "Sunset over harbour",
-        "caption": "Mediterranean sunset"
+        "alt": "Corsairs Monument",
+        "caption": "Corsairs Monument"
       },
       {
-        "alt": "Waterfront dining",
-        "caption": "Seaside restaurants"
+        "alt": "Passenger vessels",
+        "caption": "Passenger vessels"
       },
       {
-        "alt": "Formentera ferry",
-        "caption": "Ferry terminal"
+        "alt": "Masts and moorings",
+        "caption": "Masts and moorings"
       },
       {
-        "alt": "Harbour promenade",
-        "caption": "Evening promenade"
+        "alt": "Street with terraces",
+        "caption": "Street with terraces"
       },
       {
-        "alt": "Ibiza town view",
-        "caption": "Ibiza Town from harbour"
+        "alt": "Yacht at dusk",
+        "caption": "Yacht at dusk"
+      },
+      {
+        "alt": "Harbourfront square",
+        "caption": "Harbourfront square"
+      },
+      {
+        "alt": "Boats in the bay",
+        "caption": "Boats in the bay"
+      },
+      {
+        "alt": "Sailing ship at the quay",
+        "caption": "Sailing ship at the quay"
+      },
+      {
+        "alt": "Illuminated vessel",
+        "caption": "Illuminated vessel"
+      },
+      {
+        "alt": "Moored boats",
+        "caption": "Moored boats"
+      },
+      {
+        "alt": "Waterside promenade",
+        "caption": "Waterside promenade"
+      },
+      {
+        "alt": "Waterfront façades",
+        "caption": "Waterfront façades"
+      },
+      {
+        "alt": "Illuminated garden path",
+        "caption": "Illuminated garden path"
+      },
+      {
+        "alt": "Rocky cove",
+        "caption": "Rocky cove"
+      },
+      {
+        "alt": "Sandy beach",
+        "caption": "Sandy beach"
       }
     ]
   },
   "reviews": {
     "title": "Google Maps Rating & Visitor Notes",
-    "declaration": "We no longer reproduce individual visitor quotes on this page. Instead, we show the latest public Google Maps rating together with practical notes that help you plan a visit to Ibiza Harbour.",
+    "declaration": "Public Google Maps rating checked on 10 November 2026; the score belongs to its harbour place listing.",
     "notesTitle": "What people usually come here for",
     "notes": [
       "Waterfront walks with open views of Dalt Vila, marina berths and evening light over the harbour.",
@@ -140,11 +182,11 @@
       },
       "reviewCount": {
         "label": "Public reviews",
-        "value": "24,376"
+        "value": "24,452"
       },
       "lastChecked": {
         "label": "Last checked",
-        "value": "October 2026"
+        "value": "10 November 2026"
       }
     }
   },
@@ -156,19 +198,19 @@
     },
     "hours": {
       "label": "Opening Hours",
-      "value": "Open 24 hours — Public access area. Commercial venues and restaurants typically open from morning until late night."
+      "value": "Google Maps lists this harbour place as open 24 hours. Terminals, operational quays, museums and businesses have their own hours and access arrangements."
     },
     "transport": {
       "label": "Getting There",
-      "value": "From Ibiza Airport (IBZ): ~10-15 min by taxi (~€17) or ~30 min by public bus."
+      "value": "Identify your terminal or quay first. From the airport, check current transport and give a taxi your exact destination. Timetables, traffic and fares depend on the service."
     },
     "parking": {
       "label": "Parking",
-      "value": "Free and paid parking available. Very limited in peak season (June–September) — public transport or taxi recommended."
+      "value": "Follow signs and designated parking areas. The promenade, marinas and quays have different vehicle restrictions; do not assume free parking beside your boarding point."
     },
     "accessibility": {
       "label": "Accessibility",
-      "value": "Public waterfront areas are generally walkable, with wheelchair-accessible access points and nearby parking options."
+      "value": "Ask your operator about the route to your quay and assistance. Harbour promenades and the cobbled ascent into Dalt Vila have different access conditions."
     },
     "phone": {
       "label": "Phone",
@@ -180,7 +222,7 @@
     },
     "lastChecked": {
       "label": "Latest data check",
-      "value": "Google Maps and address details reviewed in October 2026"
+      "value": "Google Maps listing, rating and address: 10 November 2026."
     }
   },
   "map": {
@@ -201,29 +243,29 @@
     "copyright": "© 2026 Ibiza Harbour · Port d'Eivissa",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
-    "cookies": "Cookie Settings"
+    "cookies": "Cookies and browser storage"
   },
   "privacy": {
     "backHome": "Back to Home",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: 10 November 2026",
     "intro": "This Privacy Policy explains how ibzharbour.com collects, uses, and protects your personal information when you visit our website. We are committed to protecting your privacy and ensuring a safe browsing experience.",
     "sections": [
       {
         "title": "Information We Collect",
-        "content": "We collect minimal data necessary to provide our services. This may include: browsing data (IP address, browser type, pages visited), cookies and similar technologies, and any information you voluntarily provide via contact forms or email. When you visit our site, we may also receive general geographic information based on your IP address to provide relevant content."
+        "content": "When pages load, the hosting service and third-party resource providers receive connection information such as your IP address and browser details. This website provides no account, booking or contact form. Your browser can retain theme and language preferences."
       },
       {
         "title": "How We Use Your Information",
-        "content": "We use collected information to: improve website content and user experience, analyse site traffic and usage patterns, respond to inquiries, and comply with legal obligations. We may use aggregated, anonymised data for statistical purposes to understand how visitors use our site."
+        "content": "Connection data supports delivery and operation of the site and its embedded resources. Theme and language preferences support the choices you make while browsing. If you email the published contact address, the email provider processes that correspondence."
       },
       {
         "title": "Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for photography). Additionally, we may display Google AdSense advertisements. These services have their own privacy policies and may collect data according to their terms."
+        "content": "This site loads Google Fonts, an embedded Google Maps frame on the harbour page and a Google AdSense script. These services have their own privacy policies and may receive connection data and use cookies. Gallery photographs are served from this website; no Google Analytics tag is configured in the current site code."
       },
       {
         "title": "Cookies and Tracking Technologies",
-        "content": "We use cookies to enhance your browsing experience. Essential cookies are required for basic site functionality. Analytics cookies help us understand how visitors interact with our website. Marketing cookies may be used to display relevant advertisements. You can manage your cookie preferences through our Cookie Settings page."
+        "content": "The site uses browser local storage for theme choice, and the language setting may be stored in a cookie. The Cookies and browser storage page explains how to manage stored data through your browser. It does not provide controls that prevent third-party scripts from loading."
       },
       {
         "title": "Your Rights",
@@ -248,7 +290,7 @@
   "terms": {
     "backHome": "Back to Home",
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: 10 November 2026",
     "intro": "By accessing and using ibzharbour.com, you agree to be bound by these Terms of Service. Please read these terms carefully before using our website. If you do not agree with any part of these terms, please do not use our site.",
     "sections": [
       {
@@ -261,7 +303,7 @@
       },
       {
         "title": "Intellectual Property",
-        "content": "Website design and original content are protected by copyright. Photographs are sourced from Unsplash under their licence terms or provided by users. Google Maps data is used under Google's Terms of Service. Any reproduction, distribution, or use of our content without explicit permission is prohibited."
+        "content": "The site design and original text are protected by copyright. Photographs, maps and other third-party material remain subject to their respective rights and any displayed credits. Their appearance here does not grant permission to reuse them."
       },
       {
         "title": "External Links",
@@ -285,33 +327,15 @@
   },
   "cookieSettings": {
     "backHome": "Back to Home",
-    "title": "Cookie Settings",
-    "lastUpdated": "Last updated: March 2026",
-    "intro": "We use cookies to enhance your browsing experience. You can manage your preferences below.",
-    "necessary": {
-      "title": "Essential Cookies",
-      "description": "Required for the website to function properly. These cannot be disabled.",
-      "status": "Always active"
-    },
-    "analytics": {
-      "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with our website by collecting anonymous usage data.",
-      "enabled": "Enabled",
-      "disabled": "Disabled"
-    },
-    "preferences": {
-      "title": "Preference Cookies",
-      "description": "Remember your settings such as language and theme preferences.",
-      "enabled": "Enabled",
-      "disabled": "Disabled"
-    },
-    "marketing": {
-      "title": "Marketing Cookies",
-      "description": "Used to deliver relevant advertisements and track campaign effectiveness.",
-      "enabled": "Enabled",
-      "disabled": "Disabled"
-    },
-    "save": "Save Preferences"
+    "lastUpdated": "Last updated: 10 November 2026",
+    "title": "Cookies and browser storage",
+    "intro": "This page explains the storage and third-party resources used by this site. Use your browser settings to review, block or delete cookies and site data.",
+    "localTitle": "Site preferences",
+    "local": "Your theme choice is stored in browser local storage. The language setting may be remembered in a cookie. Clearing site data resets saved preferences.",
+    "externalTitle": "Third-party resources",
+    "external": "Pages load Google Fonts and a Google AdSense script. The harbour map uses an embedded Google Maps frame. These providers receive connection information and may use their own cookies according to their policies.",
+    "browserTitle": "Managing stored data",
+    "browser": "Open your browser’s privacy or site-data settings for ibzharbour.com to inspect or remove stored data and adjust cookie or tracking restrictions. Restrictions may affect embedded content and advertising. This page does not provide a switch that controls third-party scripts."
   },
   "theme": {
     "light": "Light",

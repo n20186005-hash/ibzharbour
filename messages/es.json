@@ -10,15 +10,17 @@
     "map": "Mapa",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "cookies": "Cookies"
+    "cookies": "Cookies",
+    "menu": "Menú",
+    "nearby": "Patrimonio"
   },
   "hero": {
     "title": "Puerto de Ibiza (Port d'Eivissa)",
     "subtitle": "Guía del puerto de Ibiza: ferris, marinas y vistas a Dalt Vila",
     "rating": "4.5/5",
-    "reviewCount": "24.376",
+    "reviewCount": "24.452",
     "reviewLabel": "reseñas en Google Maps",
-    "hours": "Abierto las 24 horas",
+    "hours": "Google Maps: acceso público 24 h",
     "openMaps": "Abrir en Google Maps",
     "tags": [
       "Puerto",
@@ -84,47 +86,87 @@
   },
   "gallery": {
     "title": "Galería de Fotos",
-    "subtitle": "Imágenes del puerto y sus alrededores",
+    "subtitle": "Fotografías de referencia; algunas ubicaciones no se han confirmado.",
     "source": "Foto: Google Maps (última actualización: 2026). Para ver la galería completa, haz clic abajo.",
     "viewAll": "Ver todas las fotos en Google Maps",
     "images": [
       {
-        "alt": "Panorámica del puerto de Ibiza",
-        "caption": "Vista panorámica del puerto"
+        "alt": "Costa e islotes",
+        "caption": "Costa e islotes"
       },
       {
-        "alt": "Yates de lujo",
-        "caption": "Yates en la marina"
+        "alt": "Luz de tarde sobre el puerto",
+        "caption": "Luz de tarde sobre el puerto"
       },
       {
-        "alt": "Casco antiguo de Dalt Vila",
-        "caption": "Perfil de Dalt Vila"
+        "alt": "Arquitectura de colores",
+        "caption": "Arquitectura de colores"
       },
       {
-        "alt": "Atardecer sobre el puerto",
-        "caption": "Atardecer mediterráneo"
+        "alt": "Monumento a los Corsarios",
+        "caption": "Monumento a los Corsarios"
       },
       {
-        "alt": "Restaurantes junto al mar",
-        "caption": "Restaurantes frente al mar"
+        "alt": "Barcos de pasajeros",
+        "caption": "Barcos de pasajeros"
       },
       {
-        "alt": "Ferri a Formentera",
-        "caption": "Terminal de ferris"
+        "alt": "Mástiles y amarres",
+        "caption": "Mástiles y amarres"
       },
       {
-        "alt": "Paseo del puerto",
-        "caption": "Paseo nocturno"
+        "alt": "Calle con terrazas",
+        "caption": "Calle con terrazas"
       },
       {
-        "alt": "Vista de la ciudad de Ibiza",
-        "caption": "Ibiza ciudad desde el puerto"
+        "alt": "Yate al atardecer",
+        "caption": "Yate al atardecer"
+      },
+      {
+        "alt": "Plaza junto al puerto",
+        "caption": "Plaza junto al puerto"
+      },
+      {
+        "alt": "Barcos en la bahía",
+        "caption": "Barcos en la bahía"
+      },
+      {
+        "alt": "Velero en el muelle",
+        "caption": "Velero en el muelle"
+      },
+      {
+        "alt": "Embarcación iluminada",
+        "caption": "Embarcación iluminada"
+      },
+      {
+        "alt": "Barcas amarradas",
+        "caption": "Barcas amarradas"
+      },
+      {
+        "alt": "Paseo junto al agua",
+        "caption": "Paseo junto al agua"
+      },
+      {
+        "alt": "Fachadas del frente marítimo",
+        "caption": "Fachadas del frente marítimo"
+      },
+      {
+        "alt": "Sendero ajardinado iluminado",
+        "caption": "Sendero ajardinado iluminado"
+      },
+      {
+        "alt": "Cala rocosa",
+        "caption": "Cala rocosa"
+      },
+      {
+        "alt": "Playa de arena",
+        "caption": "Playa de arena"
       }
     ]
   },
   "reviews": {
     "title": "Valoración en Google Maps y notas de visita",
-    "declaration": "Ya no reproducimos citas individuales de visitantes en esta página. En su lugar mostramos la valoración pública más reciente de Google Maps junto con notas prácticas para planificar una visita al Puerto de Ibiza.",
+    "declaration": "Valoración pública de Google Maps consultada el 10 de noviembre de 2026; corresponde a su ficha del puerto.",
     "notesTitle": "Para qué suele venir la gente",
     "notes": [
       "Pasear junto al agua con vistas abiertas a Dalt Vila, a las marinas y a la luz del atardecer sobre el puerto.",
@@ -140,11 +182,11 @@
       },
       "reviewCount": {
         "label": "Reseñas públicas",
-        "value": "24.376"
+        "value": "24.452"
       },
       "lastChecked": {
         "label": "Última revisión",
-        "value": "Octubre 2026"
+        "value": "10 de noviembre de 2026"
       }
     }
   },
@@ -156,19 +198,19 @@
     },
     "hours": {
       "label": "Horario de apertura",
-      "value": "Abierto las 24 horas — Zona de acceso público. Los establecimientos comerciales y restaurantes suelen abrir desde la mañana hasta bien entrada la noche."
+      "value": "Google Maps indica 24 horas para esta ficha del puerto. Terminales, muelles operativos, museos y negocios tienen horarios y accesos propios."
     },
     "transport": {
       "label": "Cómo llegar",
-      "value": "Desde el Aeropuerto de Ibiza (IBZ): ~10-15 min en taxi (~17 €) o ~30 min en autobús público."
+      "value": "Identifica primero tu terminal o muelle. Desde el aeropuerto, consulta el transporte vigente y facilita al taxi el destino exacto. Horarios, tráfico y tarifa dependen del servicio."
     },
     "parking": {
       "label": "Aparcamiento",
-      "value": "Aparcamiento gratuito y de pago disponible. Muy limitado en temporada alta (junio-septiembre) — se recomienda transporte público o taxi."
+      "value": "Sigue la señalización y las zonas autorizadas. El paseo, las marinas y los muelles tienen restricciones diferentes; no presupongas aparcamiento gratuito junto al embarque."
     },
     "accessibility": {
       "label": "Accesibilidad",
-      "value": "Las zonas públicas del frente marítimo suelen ser transitables y cuentan con accesos adaptados y opciones de aparcamiento cercanas."
+      "value": "Consulta al operador el recorrido a tu muelle y la asistencia. El paseo portuario y la subida empedrada a Dalt Vila presentan condiciones distintas."
     },
     "phone": {
       "label": "Teléfono",
@@ -180,7 +222,7 @@
     },
     "lastChecked": {
       "label": "Última comprobación de datos",
-      "value": "Datos de Google Maps y dirección revisados en octubre de 2026"
+      "value": "Google Maps, valoración y dirección: 10 de noviembre de 2026."
     }
   },
   "map": {
@@ -201,29 +243,29 @@
     "copyright": "© 2026 Ibiza Harbour · Port d'Eivissa",
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio",
-    "cookies": "Configuración de Cookies"
+    "cookies": "Cookies y almacenamiento del navegador"
   },
   "privacy": {
     "backHome": "Volver al Inicio",
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: marzo 2026",
+    "lastUpdated": "Última actualización: 10 de noviembre de 2026",
     "intro": "Esta Política de Privacidad explica cómo ibzharbour.com recopila, utiliza y protege tu información personal cuando visitas nuestro sitio web. Nos comprometemos a proteger tu privacidad y garantizar una experiencia de navegación segura.",
     "sections": [
       {
         "title": "Información que Recopilamos",
-        "content": "Recopilamos los datos mínimos necesarios para ofrecer nuestros servicios. Esto puede incluir: datos de navegación (dirección IP, tipo de navegador, páginas visitadas), cookies y tecnologías similares, y cualquier información que proporciones voluntariamente a través de formularios de contacto o correo electrónico."
+        "content": "Al cargar las páginas, el alojamiento y los proveedores de recursos de terceros reciben datos de conexión, como la dirección IP y detalles del navegador. Este sitio no ofrece cuentas, reservas ni formularios de contacto. El navegador puede guardar las preferencias de tema e idioma."
       },
       {
         "title": "Cómo Utilizamos tu Información",
-        "content": "Utilizamos la información recopilada para: mejorar el contenido y la experiencia de usuario del sitio web, analizar el tráfico y los patrones de uso, responder consultas y cumplir con las obligaciones legales."
+        "content": "Los datos de conexión permiten entregar y mantener el sitio y sus recursos integrados. Las preferencias de tema e idioma recuerdan tus elecciones de navegación. Si escribes al correo publicado, el proveedor de correo procesa esa correspondencia."
       },
       {
         "title": "Servicios de Terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para fotografías). También podemos mostrar anuncios de Google AdSense. Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Este sitio carga Google Fonts, un marco de Google Maps en la página del puerto y un script de Google AdSense. Estos servicios tienen sus propias políticas de privacidad y pueden recibir datos de conexión y utilizar cookies. Las fotos de la galería se sirven desde este sitio; el código actual no configura una etiqueta de Google Analytics."
       },
       {
         "title": "Cookies y Tecnologías de Seguimiento",
-        "content": "Utilizamos cookies para mejorar tu experiencia de navegación. Las cookies esenciales son necesarias para la funcionalidad básica del sitio. Las cookies analíticas nos ayudan a entender cómo interactúan los visitantes con nuestro sitio web. Puedes gestionar tus preferencias de cookies a través de nuestra página de Configuración de Cookies."
+        "content": "El sitio utiliza almacenamiento local para el tema y puede guardar el idioma en una cookie. La página Cookies y almacenamiento del navegador explica cómo gestionar los datos desde el navegador. No ofrece controles que impidan cargar los scripts de terceros."
       },
       {
         "title": "Tus Derechos",
@@ -248,7 +290,7 @@
   "terms": {
     "backHome": "Volver al Inicio",
     "title": "Términos de Servicio",
-    "lastUpdated": "Última actualización: marzo 2026",
+    "lastUpdated": "Última actualización: 10 de noviembre de 2026",
     "intro": "Al acceder y utilizar ibzharbour.com, aceptas quedar vinculado por estos Términos de Servicio. Lee estos términos cuidadosamente antes de usar nuestro sitio. Si no estás de acuerdo con alguna parte de estos términos, no uses nuestro sitio.",
     "sections": [
       {
@@ -261,7 +303,7 @@
       },
       {
         "title": "Propiedad Intelectual",
-        "content": "El diseño del sitio web y el contenido original están protegidos por derechos de autor. Las fotografías proceden de Unsplash bajo sus términos de licencia. Los datos de Google Maps se utilizan conforme a las Condiciones de Servicio de Google."
+        "content": "El diseño del sitio y los textos originales están protegidos por derechos de autor. Las fotografías, los mapas y otros materiales de terceros conservan sus respectivos derechos y los créditos indicados. Su publicación aquí no concede permiso para reutilizarlos."
       },
       {
         "title": "Enlaces Externos",
@@ -285,33 +327,15 @@
   },
   "cookieSettings": {
     "backHome": "Volver al Inicio",
-    "title": "Configuración de Cookies",
-    "lastUpdated": "Última actualización: marzo 2026",
-    "intro": "Utilizamos cookies para mejorar tu experiencia de navegación. Puedes gestionar tus preferencias a continuación.",
-    "necessary": {
-      "title": "Cookies Esenciales",
-      "description": "Necesarias para el correcto funcionamiento del sitio web. No se pueden desactivar.",
-      "status": "Siempre activas"
-    },
-    "analytics": {
-      "title": "Cookies de Análisis",
-      "description": "Nos ayudan a entender cómo interactúan los visitantes con nuestro sitio web mediante la recopilación de datos de uso anónimos.",
-      "enabled": "Activadas",
-      "disabled": "Desactivadas"
-    },
-    "preferences": {
-      "title": "Cookies de Preferencias",
-      "description": "Recuerdan tus ajustes como el idioma y las preferencias de tema.",
-      "enabled": "Activadas",
-      "disabled": "Desactivadas"
-    },
-    "marketing": {
-      "title": "Cookies de Marketing",
-      "description": "Se utilizan para mostrar publicidad relevante y medir la eficacia de las campañas.",
-      "enabled": "Activadas",
-      "disabled": "Desactivadas"
-    },
-    "save": "Guardar Preferencias"
+    "lastUpdated": "Última actualización: 10 de noviembre de 2026",
+    "title": "Cookies y almacenamiento del navegador",
+    "intro": "Esta página explica el almacenamiento y los recursos de terceros utilizados en el sitio. Usa la configuración del navegador para revisar, bloquear o borrar las cookies y los datos del sitio.",
+    "localTitle": "Preferencias del sitio",
+    "local": "La elección del tema se guarda en el almacenamiento local del navegador. El idioma puede recordarse mediante una cookie. Borrar los datos del sitio restablece las preferencias guardadas.",
+    "externalTitle": "Recursos de terceros",
+    "external": "Las páginas cargan Google Fonts y un script de Google AdSense. El mapa del puerto utiliza un marco integrado de Google Maps. Estos proveedores reciben datos de conexión y pueden utilizar sus propias cookies según sus políticas.",
+    "browserTitle": "Gestionar los datos guardados",
+    "browser": "Abre los ajustes de privacidad o datos de sitios de tu navegador para ibzharbour.com. Allí puedes revisar o borrar datos y ajustar las restricciones de cookies o seguimiento. Las restricciones pueden afectar al contenido integrado y a la publicidad. Esta página no ofrece un interruptor que controle los scripts de terceros."
   },
   "theme": {
     "light": "Claro",

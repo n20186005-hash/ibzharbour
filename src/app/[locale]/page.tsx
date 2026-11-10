@@ -1,3 +1,5 @@
+import NearbyAttractions from '@/components/NearbyAttractions';
+import {isAttractionLocale} from '@/content/attractions';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Explore from '@/components/Explore';
@@ -82,6 +84,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
       <Hero />
       <About />
       <Explore />
+      <NearbyAttractions locale={isAttractionLocale(locale) ? locale : 'es'} />
       <SeoGuidesSection />
       <Gallery />
       <Reviews />

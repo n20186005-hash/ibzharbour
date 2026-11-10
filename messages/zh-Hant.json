@@ -10,15 +10,17 @@
     "map": "地圖",
     "privacy": "隱私權",
     "terms": "服務條款",
-    "cookies": "Cookie 設定"
+    "cookies": "Cookie 設定",
+    "menu": "導覽",
+    "nearby": "文化景點"
   },
   "hero": {
     "title": "伊維薩港 Ibiza Harbour",
     "subtitle": "Port d'Eivissa 導覽：渡輪、遊艇碼頭與 Dalt Vila 景觀",
     "rating": "4.5/5",
-    "reviewCount": "24,376",
+    "reviewCount": "24,452",
     "reviewLabel": "則 Google Maps 評論",
-    "hours": "全天候開放",
+    "hours": "Google Maps 標示公共區域全天開放",
     "openMaps": "在 Google 地圖上開啟",
     "tags": [
       "港口",
@@ -84,47 +86,87 @@
   },
   "gallery": {
     "title": "相簿",
-    "subtitle": "港口及周邊景觀",
+    "subtitle": "景觀參考照片；部分拍攝地點尚未確認。",
     "source": "照片來源：Google 地圖（最後更新：2026 年）。如需查看完整相簿，請點擊下方連結。",
     "viewAll": "在 Google 地圖上查看所有照片",
     "images": [
       {
-        "alt": "伊維薩港全景",
-        "caption": "港口全景"
+        "alt": "海岸與離岸小島",
+        "caption": "海岸與離岸小島"
       },
       {
-        "alt": "豪華遊艇",
-        "caption": "碼頭遊艇"
+        "alt": "港口暮色",
+        "caption": "港口暮色"
       },
       {
-        "alt": "達爾特維拉古城",
-        "caption": "達爾特維拉天際線"
+        "alt": "彩色建築",
+        "caption": "彩色建築"
       },
       {
-        "alt": "港口日落",
-        "caption": "地中海日落"
+        "alt": "海盜船長紀念碑",
+        "caption": "海盜船長紀念碑"
       },
       {
-        "alt": "海濱餐廳",
-        "caption": "海邊餐廳"
+        "alt": "客運船舶",
+        "caption": "客運船舶"
       },
       {
-        "alt": "福門特拉島渡輪",
-        "caption": "渡輪碼頭"
+        "alt": "桅杆與泊位",
+        "caption": "桅杆與泊位"
       },
       {
-        "alt": "港口長廊",
-        "caption": "夜間長廊"
+        "alt": "街道與露天座席",
+        "caption": "街道與露天座席"
       },
       {
-        "alt": "伊維薩市景觀",
-        "caption": "從港口眺望伊維薩市"
+        "alt": "黃昏的遊艇",
+        "caption": "黃昏的遊艇"
+      },
+      {
+        "alt": "港邊廣場",
+        "caption": "港邊廣場"
+      },
+      {
+        "alt": "海灣船隻",
+        "caption": "海灣船隻"
+      },
+      {
+        "alt": "靠岸帆船",
+        "caption": "靠岸帆船"
+      },
+      {
+        "alt": "夜間船舶燈光",
+        "caption": "夜間船舶燈光"
+      },
+      {
+        "alt": "停泊船隻",
+        "caption": "停泊船隻"
+      },
+      {
+        "alt": "水岸步道",
+        "caption": "水岸步道"
+      },
+      {
+        "alt": "海濱建築立面",
+        "caption": "海濱建築立面"
+      },
+      {
+        "alt": "燈光照明的花園步道",
+        "caption": "燈光照明的花園步道"
+      },
+      {
+        "alt": "岩石海灣",
+        "caption": "岩石海灣"
+      },
+      {
+        "alt": "沙灘",
+        "caption": "沙灘"
       }
     ]
   },
   "reviews": {
     "title": "Google Maps 評分與到訪重點",
-    "declaration": "本頁不再展示個別訪客引言，而是保留最新的 Google Maps 公開評分，搭配更實用的到訪提示，方便你規劃 Ibiza Harbour 行程。",
+    "declaration": "2026 年 11 月 10 日查閱的 Google Maps 公開評分，對應其港口地點資訊。",
     "notesTitle": "多數人來這裡會做什麼",
     "notes": [
       "沿著海港散步，拍攝 Dalt Vila、遊艇碼頭與傍晚港景。",
@@ -140,11 +182,11 @@
       },
       "reviewCount": {
         "label": "公開評論數",
-        "value": "24,376"
+        "value": "24,452"
       },
       "lastChecked": {
         "label": "最後核對",
-        "value": "2026 年 10 月"
+        "value": "2026 年 11 月 10 日"
       }
     }
   },
@@ -156,19 +198,19 @@
     },
     "hours": {
       "label": "開放時間",
-      "value": "全天候開放——公共區域。商業場所和餐廳通常從早上營業至深夜。"
+      "value": "Google Maps 此港口地點標示全天開放。客運大樓、作業碼頭、博物館與商家的開放時間及入場安排各不相同。"
     },
     "transport": {
       "label": "交通方式",
-      "value": "從伊維薩機場（IBZ）出發：搭乘計程車約 10-15 分鐘（約 €17），或搭乘公車約 30 分鐘。"
+      "value": "先確認要前往的客運大樓或碼頭。從機場出發時查詢當前交通服務，搭計程車請提供確切目的地；班次、車程與費用依實際服務及交通而異。"
     },
     "parking": {
       "label": "停車資訊",
-      "value": "提供免費及收費停車位。旺季（六月至九月）車位非常有限，建議搭乘公共交通工具或計程車。"
+      "value": "依現場標示使用合法停車區。公共步道、遊艇碼頭與作業碼頭的車輛管制不同，請勿預期登船處旁一定有免費車位。"
     },
     "accessibility": {
       "label": "無障礙設施",
-      "value": "港邊公共區域大致平坦好走，並提供無障礙出入口與鄰近停車選項。"
+      "value": "請向營運方確認前往碼頭的路線及協助安排。港邊步道與 Dalt Vila 的石板上坡路面條件不同。"
     },
     "phone": {
       "label": "電話",
@@ -180,7 +222,7 @@
     },
     "lastChecked": {
       "label": "最新資料核對",
-      "value": "Google Maps 與地址資訊已於 2026 年 10 月核對"
+      "value": "Google Maps 地點、評分與地址：2026 年 11 月 10 日。"
     }
   },
   "map": {
@@ -201,29 +243,29 @@
     "copyright": "© 2026 Ibiza Harbour · Port d'Eivissa",
     "privacy": "隱私權政策",
     "terms": "服務條款",
-    "cookies": "Cookie 設定"
+    "cookies": "Cookie 與瀏覽器儲存空間"
   },
   "privacy": {
     "backHome": "返回首頁",
     "title": "隱私權政策",
-    "lastUpdated": "最後更新：2026 年 3 月",
+    "lastUpdated": "最後更新：2026 年 11 月 10 日",
     "intro": "本隱私權政策說明 ibzharbour.com 在您造訪本網站時如何收集、使用及保護您的個人資訊。我們致力於保護您的隱私並確保安全的瀏覽體驗。",
     "sections": [
       {
         "title": "我們收集的資訊",
-        "content": "我們僅收集提供服務所需的最少資料。這可能包括：瀏覽資料（IP 位址、瀏覽器類型、造訪頁面）、Cookie 及類似技術，以及您透過聯絡表單或電子郵件自願提供的任何資訊。當您造訪本網站時，我們也可能根據您的 IP 位址接收一般地理位置資訊，以提供相關內容。"
+        "content": "載入頁面時，網站代管服務及第三方資源供應者會接收 IP 位址、瀏覽器資訊等連線資料。本網站沒有會員帳號、訂房或聯絡表單。瀏覽器可儲存主題與語言偏好。"
       },
       {
         "title": "我們如何使用您的資訊",
-        "content": "我們使用所收集的資訊來：改善網站內容與使用者體驗、分析網站流量與使用模式、回覆查詢，以及遵守法律義務。我們可能使用彙總的匿名資料進行統計分析，以了解訪客如何使用我們的網站。"
+        "content": "連線資料用於傳送及維持網站與嵌入資源的運作。主題與語言偏好用於記住您的瀏覽選擇。如您寄信至公開聯絡地址，電子郵件服務商會處理該通信。"
       },
       {
         "title": "第三方服務",
-        "content": "本網站可能使用第三方服務，例如 Google 地圖（用於嵌入地圖和位置資料）、Google Analytics（用於流量分析）和 Unsplash（用於照片）。此外，我們可能顯示 Google AdSense 廣告。這些服務各有其隱私權政策，可能會根據其條款收集資料。"
+        "content": "本網站會載入 Google Fonts、港口頁面的 Google Maps 嵌入框架及 Google AdSense 程式。這些服務各有隱私權政策，可能接收連線資料並使用 Cookie。圖庫照片由本網站提供；目前網站程式未設定 Google Analytics 標籤。"
       },
       {
         "title": "Cookie 和追蹤技術",
-        "content": "我們使用 Cookie 來提升您的瀏覽體驗。必要 Cookie 是網站基本功能所必需的。分析 Cookie 幫助我們了解訪客如何與網站互動。行銷 Cookie 可能用於顯示相關廣告。您可以透過 Cookie 設定頁面管理您的偏好設定。"
+        "content": "網站透過本機儲存空間記住主題，也可能透過 Cookie 儲存語言。「Cookie 與瀏覽器儲存空間」頁面說明如何使用瀏覽器管理資料，沒有提供阻止第三方程式載入的控制項。"
       },
       {
         "title": "您的權利",
@@ -248,7 +290,7 @@
   "terms": {
     "backHome": "返回首頁",
     "title": "服務條款",
-    "lastUpdated": "最後更新：2026 年 3 月",
+    "lastUpdated": "最後更新：2026 年 11 月 10 日",
     "intro": "使用及存取 ibzharbour.com 即表示您同意受本服務條款約束。請在使用本網站前仔細閱讀這些條款。如果您不同意這些條款的任何部分，請不要使用我們的網站。",
     "sections": [
       {
@@ -261,7 +303,7 @@
       },
       {
         "title": "智慧財產權",
-        "content": "網站設計及原創內容受著作權保護。照片來自 Unsplash，依其授權條款使用或由使用者提供。Google 地圖資料依 Google 服務條款使用。未經明確許可，禁止複製、散佈或使用我們的內容。"
+        "content": "網站設計與原創文字受著作權保護。照片、地圖及其他第三方素材仍受各自權利與已列出的署名規範約束。於本網站展示不代表授予再利用許可。"
       },
       {
         "title": "外部連結",
@@ -285,33 +327,15 @@
   },
   "cookieSettings": {
     "backHome": "返回首頁",
-    "title": "Cookie 設定",
-    "lastUpdated": "最後更新：2026 年 3 月",
-    "intro": "我們使用 Cookie 來提升您的瀏覽體驗。您可以在下方管理您的偏好設定。",
-    "necessary": {
-      "title": "必要 Cookie",
-      "description": "網站正常運作所需，無法停用。",
-      "status": "始終啟用"
-    },
-    "analytics": {
-      "title": "分析 Cookie",
-      "description": "透過收集匿名使用資料，幫助我們了解訪客如何與網站互動。",
-      "enabled": "已啟用",
-      "disabled": "已停用"
-    },
-    "preferences": {
-      "title": "偏好設定 Cookie",
-      "description": "記住您的設定，例如語言和主題偏好。",
-      "enabled": "已啟用",
-      "disabled": "已停用"
-    },
-    "marketing": {
-      "title": "行銷 Cookie",
-      "description": "用於投放相關廣告並追蹤活動成效。",
-      "enabled": "已啟用",
-      "disabled": "已停用"
-    },
-    "save": "儲存偏好設定"
+    "lastUpdated": "最後更新：2026 年 11 月 10 日",
+    "title": "Cookie 與瀏覽器儲存空間",
+    "intro": "本頁說明網站使用的儲存方式與第三方資源。您可透過瀏覽器設定，檢查、封鎖或刪除 Cookie 及網站資料。",
+    "localTitle": "網站偏好設定",
+    "local": "主題選擇會儲存在瀏覽器的本機儲存空間；語言選擇可能透過 Cookie 記住。清除網站資料會重設已儲存的偏好。",
+    "externalTitle": "第三方資源",
+    "external": "頁面會載入 Google Fonts 與 Google AdSense 程式；港口地圖使用 Google Maps 嵌入框架。這些服務會接收連線資訊，也可能依各自政策使用 Cookie。",
+    "browserTitle": "管理已儲存的資料",
+    "browser": "請在瀏覽器的隱私權或網站資料設定中找到 ibzharbour.com，檢查或清除資料，並調整 Cookie 與追蹤限制。限制可能影響嵌入內容及廣告。本頁沒有可控制第三方程式載入的開關。"
   },
   "theme": {
     "light": "淺色",

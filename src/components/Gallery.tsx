@@ -3,8 +3,8 @@ import { useTranslations } from 'next-intl';
 import { useState, useEffect } from 'react';
 
 const PHOTOS = Array.from({ length: 18 }, (_, i) => ({
-  src: `/gallery/images (${i + 1}).jpg`,
-  thumb: `/gallery/images (${i + 1}).jpg`,
+  src: `/gallery/images (${i === 3 ? 9 : i + 1}).jpg`,
+  thumb: `/gallery/images (${i === 3 ? 9 : i + 1}).jpg`,
 }));
 
 const PHOTOS_PER_PAGE = 6;
@@ -15,53 +15,9 @@ export default function Gallery() {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const totalPages = Math.ceil(PHOTOS.length / PHOTOS_PER_PAGE);
 
-  const getImageAlt = (index: number) => {
-    const alts = [
-      'Ibiza Harbour panoramic view',
-      'Luxury yachts at Marina',
-      'Dalt Vila old town skyline',
-      'Sunset over the Mediterranean',
-      'Waterfront promenade',
-      'Historic harbour area',
-      'Evening atmosphere',
-      'Marina at dusk',
-      'Harbour architecture',
-      'Coastal scenery',
-      'Nautical lifestyle',
-      'Port d\'Eivissa',
-      'Ibiza coastline',
-      'Mediterranean marina',
-      'Old town walls',
-      'Seaside views',
-      'Yacht harbour',
-      'Harbourfront scene',
-    ];
-    return alts[index % alts.length];
-  };
-
-  const getImageCaption = (index: number) => {
-    const captions = [
-      'Harbour panoramic view',
-      'Marina luxury yachts',
-      'Dalt Vila from the sea',
-      'Mediterranean sunset',
-      'Passeig Marítim promenade',
-      'Historic harbour',
-      'Evening ambience',
-      'Marina at twilight',
-      'Harbour architecture',
-      'Coastal scenery',
-      'Yacht lifestyle',
-      'Port d\'Eivissa',
-      'Ibiza coastline',
-      'Mediterranean marina',
-      'Ancient walls',
-      'Seaside views',
-      'Yacht harbour',
-      'Harbourfront',
-    ];
-    return captions[index % captions.length];
-  };
+  const captions = t.raw('images') as {alt: string; caption: string}[];
+  const getImageAlt = (index: number) => captions[index].alt;
+  const getImageCaption = (index: number) => captions[index].caption;
 
   const currentPhotos = PHOTOS.slice(
     currentPage * PHOTOS_PER_PAGE,
@@ -155,7 +111,7 @@ export default function Gallery() {
         <p className="mt-6 text-sm" style={{ color: 'var(--text-muted)' }}>
           {t('source')}{' '}
           <a
-            href="https://maps.app.goo.gl/7WjDJAmt9yVvMMjn7"
+            href="https://maps.app.goo.gl/3g3UaPpcdnbCeZxX7"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: 'var(--accent)' }}

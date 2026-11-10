@@ -3,7 +3,11 @@ import { useTranslations } from 'next-intl';
 
 export default function References() {
   const t = useTranslations('references');
-  const sources = ['google', 'ports', 'city'] as const;
+  const sources = [
+    {key: 'google', href: 'https://maps.app.goo.gl/3g3UaPpcdnbCeZxX7'},
+    {key: 'ports', href: 'https://www.portsdebalears.com/index.php/es/eivissa'},
+    {key: 'city', href: 'https://turismo.eivissa.es/el-recinto-amurallado-de-dalt-vila'}
+  ] as const;
 
   return (
     <section className="section">
@@ -15,9 +19,9 @@ export default function References() {
       </p>
       <ul className="space-y-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
         {sources.map((source) => (
-          <li key={source} className="flex items-center gap-2">
+          <li key={source.key} className="flex items-center gap-2">
             <span style={{ color: 'var(--accent)' }}>•</span>
-            {t(`sources.${source}`)}
+            <a href={source.href} target="_blank" rel="noopener noreferrer" className="underline">{t(`sources.${source.key}`)}</a>
           </li>
         ))}
       </ul>
