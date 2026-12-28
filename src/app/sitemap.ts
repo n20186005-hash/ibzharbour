@@ -1,3 +1,4 @@
+import {itinerarySlug} from '@/content/port-itineraries';
 import {attractions, attractionLocales} from '@/content/attractions';
 import type {MetadataRoute} from 'next';
 import {routing} from '@/i18n/routing';
@@ -17,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: route === '' ? 0.9 : 0.3
       });
     }
+
+    entries.push({
+      url: `${baseUrl}/${locale}/${itinerarySlug}`,
+      changeFrequency: 'monthly',
+      priority: 0.8
+    });
 
     for (const slug of allSeoGuideSlugs) {
       entries.push({
