@@ -1,3 +1,4 @@
+import {itinerary, itinerarySlug} from '@/content/port-itineraries';
 import NearbyAttractions from '@/components/NearbyAttractions';
 import {isAttractionLocale} from '@/content/attractions';
 import Hero from '@/components/Hero';
@@ -85,6 +86,11 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
       <About />
       <Explore />
       <NearbyAttractions locale={isAttractionLocale(locale) ? locale : 'es'} />
+      <div className="section pt-0">
+        <a className="btn-primary w-full min-h-[48px] justify-center text-center whitespace-normal sm:w-auto" href={`/${locale}/${itinerarySlug}`}>
+          {itinerary.copy[isAttractionLocale(locale) ? locale : 'es'].link} →
+        </a>
+      </div>
       <SeoGuidesSection />
       <Gallery />
       <Reviews />
